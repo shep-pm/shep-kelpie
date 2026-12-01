@@ -57,7 +57,7 @@ shep-kelpie-worker-folder = { path = "crates/worker_folder" }
 # (`crabpot::run_from_args`), so no node `srt` is on that path. The library
 # only, without the `crabpot` binary. 0.5.4 is the floor: it carries
 # `WindowsStatus::runner_readable`, which doctor's Windows `sandbox` line reads.
-crabpot = { version = "0.5.4", default-features = false }
+crabpot = { version = "0.11.0", default-features = false }
 # The secret's random bytes, from the system's source on every platform
 getrandom = { version = "0.4", default-features = false, features = ["std"] }
 # Reads a ref and an ancestry in the checkout without starting git, which
@@ -67,14 +67,14 @@ gix = { version = "0.90", default-features = false, features = ["revision", "sha
 # The authenticator codes that answer a ruling from ntfy (RFC 6238 TOTP)
 hmac = { version = "0.13", default-features = false }
 # Zone-aware dates, for the reset times `/usage` prints in the maintainer's zone
-jiff = { version = "0.2", default-features = false, features = ["std", "tzdb-zoneinfo"] }
+jiff = { version = "1.0", default-features = false, features = ["std", "tzdb-zoneinfo"] }
 # Opens and renames files below a worker's folders by descriptor, so a link
 # the worker plants is refused; clears close-on-exec on a lease's connection,
 # and so a command run under the lease holds it too. `tempfile` already
 # builds it.
 rustix = { version = "1", default-features = false, features = ["std", "fs", "process"] }
 # The terminal QR code `shep kelpie totp` prints for an authenticator app to scan
-qrcode = { version = "0.14", default-features = false }
+qrcode = { version = "0.15", default-features = false }
 # The settings' JSON Schema, in the version shep-client builds it with
 schemars = { version = "1.2.2", default-features = false, features = ["derive", "std"] }
 serde = { version = "1", default-features = false, features = ["derive", "std"] }
@@ -82,11 +82,11 @@ serde = { version = "1", default-features = false, features = ["derive", "std"] 
 serde-saphyr = { version = "1", default-features = false, features = ["deserialize"] }
 serde_json = { version = "1", default-features = false, features = ["std"] }
 sha1 = { version = "0.11", default-features = false }
-shep-channel = { version = "0.24.2", default-features = false, features = ["client"] }
+shep-channel = { version = "0.25.2", default-features = false, features = ["client"] }
 # `schema` answers shep's `--schema` probe, which lookout edits kelpie's settings from
-shep-client = { version = "0.24.2", default-features = false, features = ["schema"] }
+shep-client = { version = "0.25.2", default-features = false, features = ["schema"] }
 # Handover documents, for the slices of #656 that follow
-shep-handover = "=0.19.0"
+shep-handover = "=0.25.2"
 # Each member adds the features it uses
 tempfile = { version = "3", default-features = false }
 tokio = { version = "1", default-features = false }
